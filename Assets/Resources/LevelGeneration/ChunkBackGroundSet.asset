@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3f9f48b292b82c46924bbcecbb2b34b, type: 3}
+  m_Name: ChunkBackGroundSet
+  m_EditorClassIdentifier: Assembly-CSharp::ChunkBackGroundSet
+  chunkBackGroundVariants:
+  - {fileID: 5960850475918588067, guid: 5455068e95da64c429ac27581b98968a, type: 3}
+  - {fileID: 2540462838432220841, guid: da68a51b4f88d6c44a1f0a2ca345d1b7, type: 3}
+  - {fileID: 2540462838432220841, guid: db3f3c20bb0cf5740b32ef3d48dcbf0b, type: 3}
+  - {fileID: 2540462838432220841, guid: 72dfbb4dee42fda4e8d9451d5dd6a703, type: 3}

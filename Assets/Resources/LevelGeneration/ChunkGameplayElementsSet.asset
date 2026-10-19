@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1bc14a1e8afb7a6408d16e39e73d2d07, type: 3}
+  m_Name: ChunkGameplayElementsSet
+  m_EditorClassIdentifier: Assembly-CSharp::ChunkGameplayElementsSet
+  chunkGameplayElementsVariants:
+  - {fileID: 11400000, guid: 69f72d29d8c1fd44ea7a6abbd85d0925, type: 2}
+  - {fileID: 11400000, guid: f207a4aa235ba40459f8370319effb52, type: 2}
+  - {fileID: 11400000, guid: e2c54fc697e1c5c46985257e5f6b79de, type: 2}
+  - {fileID: 11400000, guid: ef5e3cb9cf688c34b94ae33edb36ce43, type: 2}
+  - {fileID: 11400000, guid: f9d6fabdb58de624fa2b9925ad7d7820, type: 2}
