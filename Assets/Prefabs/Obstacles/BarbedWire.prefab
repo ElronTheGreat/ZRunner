@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 3316473560559517323}
   - component: {fileID: 5581733397290394580}
   - component: {fileID: 409577477636047123}
+  - component: {fileID: 6564673804262047973}
   m_Layer: 6
   m_Name: BarbedWire
   m_TagString: Untagged
@@ -138,3 +139,15 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1.8174016, y: 0.48872456}
   m_EdgeRadius: 0
+--- !u!114 &6564673804262047973
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2879421604600422561}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4b85fd9ee49a71547a9bc2ecf26139a1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Obstacle
