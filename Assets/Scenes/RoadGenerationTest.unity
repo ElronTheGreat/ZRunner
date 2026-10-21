@@ -221,6 +221,7 @@ GameObject:
   - component: {fileID: 873937070}
   - component: {fileID: 873937069}
   - component: {fileID: 873937072}
+  - component: {fileID: 873937073}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -346,6 +347,20 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!114 &873937073
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 873937068}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9762251cbdc5fbc41ab24f6645e75800, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraConstantWidth
+  DefaultResolution: {x: 1080, y: 1920}
+  WidthOrHeight: 0
 --- !u!114 &1068295078 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3859880146236510165, guid: dcf567a9c26561e48ab9bea5d17c22da, type: 3}
@@ -441,6 +456,63 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1581770652
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2496162786631598611, guid: 504ec178107abf24d93283f883c72981, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 4.9254
+      objectReference: {fileID: 0}
+    - target: {fileID: 2496162786631598611, guid: 504ec178107abf24d93283f883c72981, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.09206
+      objectReference: {fileID: 0}
+    - target: {fileID: 2496162786631598611, guid: 504ec178107abf24d93283f883c72981, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2496162786631598611, guid: 504ec178107abf24d93283f883c72981, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2496162786631598611, guid: 504ec178107abf24d93283f883c72981, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2496162786631598611, guid: 504ec178107abf24d93283f883c72981, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2496162786631598611, guid: 504ec178107abf24d93283f883c72981, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2496162786631598611, guid: 504ec178107abf24d93283f883c72981, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2496162786631598611, guid: 504ec178107abf24d93283f883c72981, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2496162786631598611, guid: 504ec178107abf24d93283f883c72981, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2496162786631598613, guid: 504ec178107abf24d93283f883c72981, type: 3}
+      propertyPath: m_Name
+      value: SceneController
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 504ec178107abf24d93283f883c72981, type: 3}
 --- !u!1001 &84649811537452817
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -562,6 +634,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 2453903791278003262, guid: c3ea90e54411a5e4684264f867d62d59, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7649042560927571820, guid: c3ea90e54411a5e4684264f867d62d59, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -674,3 +750,4 @@ SceneRoots:
   - {fileID: 84649811537452817}
   - {fileID: 501654186}
   - {fileID: 3831993436863987766}
+  - {fileID: 1581770652}
