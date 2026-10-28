@@ -208,6 +208,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 76bc119622d1b884faf2b7c067d9d8ea, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  heartsImage:
+  - {fileID: 1735598696}
+  - {fileID: 2137116125}
+  - {fileID: 1661326159}
 --- !u!114 &24815142
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1608,7 +1612,7 @@ MonoBehaviour:
   m_MinValue: 0
   m_MaxValue: 1
   m_WholeNumbers: 0
-  m_Value: 0
+  m_Value: 0.35
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls:
@@ -1636,6 +1640,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5d9255ff0465a9442b969d8224aeeb37, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  slider: {fileID: 1717221194}
+  valueText: {fileID: 1665235488}
+  mainValueText: {fileID: 1916633923}
 --- !u!1 &1735598696
 GameObject:
   m_ObjectHideFlags: 0
@@ -1890,7 +1897,7 @@ GameObject:
   - component: {fileID: 1916633924}
   - component: {fileID: 1916633923}
   m_Layer: 5
-  m_Name: Text (TMP) (1)
+  m_Name: Distance
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
