@@ -92,10 +92,10 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::LevelGeneration
   defaultRoadChunk: {fileID: 5960850475918588067, guid: 5c2eebb7ee3da1d4cb3795ee1da77442, type: 3}
   safeRoadChunk: {fileID: 5960850475918588067, guid: 807840d9f7d29ce42a640512fdca098b, type: 3}
-  distanceBetweenChunks: 14
+  distanceBetweenChunks: 10
   roadScrollSpeed: 5
   maxLoadedChunks: 4
-  levelMaxLength: 20
+  levelMaxLength: 50
   roadChunksParent: {fileID: 423992887061268796}
   levelDifficultyService: {fileID: 5559132673414352923}
 --- !u!114 &5559132673414352923

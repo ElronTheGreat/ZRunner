@@ -13,7 +13,6 @@ MonoBehaviour:
   m_Name: ChunkBackGroundSet
   m_EditorClassIdentifier: Assembly-CSharp::ChunkBackGroundSet
   chunkBackGroundVariants:
-  - {fileID: 5960850475918588067, guid: 5455068e95da64c429ac27581b98968a, type: 3}
-  - {fileID: 2540462838432220841, guid: da68a51b4f88d6c44a1f0a2ca345d1b7, type: 3}
-  - {fileID: 2540462838432220841, guid: db3f3c20bb0cf5740b32ef3d48dcbf0b, type: 3}
-  - {fileID: 2540462838432220841, guid: 72dfbb4dee42fda4e8d9451d5dd6a703, type: 3}
+  - {fileID: 5960850475918588067, guid: e96f7646fe75a334ebe308d121afef8a, type: 3}
+  - {fileID: 5960850475918588067, guid: 1d787247c7406b148943fa16f3b7c4c8, type: 3}
+  - {fileID: 5960850475918588067, guid: d6fc9c83c4c5dc9458be18415889d028, type: 3}
