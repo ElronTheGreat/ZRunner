@@ -52,7 +52,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveInput
   moveDir: 0
-  maxSpeedDragDist: 75
+  maxSpeedDragDist: 100
   visualPointer: {fileID: 5172371209921669469}
 --- !u!222 &497313438018813445
 CanvasRenderer:

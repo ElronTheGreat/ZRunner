@@ -4,6 +4,10 @@ public class PlayerAnimator : MonoBehaviour
 {
     [SerializeField] private Animator anim;
 
+    private static readonly int SpeedHash = Animator.StringToHash("Speed");
+    private static readonly int InvulnerabilityHash = Animator.StringToHash("Invulnerability");
+    private static readonly int IsDeadHash = Animator.StringToHash("IsDead");
+
     private PlayerState state;
     private PlayerEvents events;
 
@@ -18,16 +22,16 @@ public class PlayerAnimator : MonoBehaviour
 
     private void Update()
     {
-        anim.SetFloat("Speed", state.currentMoveSpeed);
+        anim.SetFloat(SpeedHash, state.currentMoveSpeed);
     }
 
     private void UpdateInvulnerabilityGraceSources()
     {
-        anim.SetBool("Invulnerability", state.invulnerabilitySources > 0);
+        anim.SetBool(InvulnerabilityHash, state.invulnerabilitySources > 0);
     }
 
     private void DeathAnimation()
     {
-        anim.SetBool("IsDead", state.isDead);
+        anim.SetBool(IsDeadHash, true);
     }
 }

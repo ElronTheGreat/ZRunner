@@ -54,7 +54,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
   initialHealth: 3
-  initialMovementSpeed: 5
+  initialMovementSpeed: 4
   initialInvisibilityGraceTime: 2
   health: {fileID: 1106391635414872279}
   input: {fileID: 1538898742213717112}
@@ -181,7 +181,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.05057946, y: -0.7799058}
+  m_Offset: {x: 0.016659781, y: -0.25334716}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -191,7 +191,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1.5462584, y: 2.287198}
+  m_Size: {x: 0.48023453, y: 0.82176733}
   m_EdgeRadius: 0
 --- !u!50 &5136599966252169742
 Rigidbody2D:
