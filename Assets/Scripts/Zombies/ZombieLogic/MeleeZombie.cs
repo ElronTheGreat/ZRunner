@@ -16,7 +16,7 @@ public class MeleeZombie : Zombie
         //Zombie Systems
         health.Initialize(state, events);
         vision.Initialize(events, detectionRange);
-        meleeAttack.Initialize(state, events, health);
+        meleeAttack.Initialize(state, events);
         movement.Initialize(state, events);
         animator.Initialize(state, events);
     }

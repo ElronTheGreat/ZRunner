@@ -6,18 +6,14 @@ public class ZombieMeleeAttack : MonoBehaviour
     private ZombieState state;
     private ZombieEvents events;
 
-    private ZombieHealth t;
-
     private void Awake() => enabled = false;
 
-    public void Initialize(ZombieState zombieState, ZombieEvents zombieEvents, ZombieHealth test)
+    public void Initialize(ZombieState zombieState, ZombieEvents zombieEvents)
     {
         state = zombieState;
         events = zombieEvents;
 
         enabled = true;
-
-        t = test;
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -28,9 +24,6 @@ public class ZombieMeleeAttack : MonoBehaviour
         {
             playerHealth.TakeDamage(this);
             events.RaiseOnAttack();
-
-            //
-            t.ReceiveDamage(15f, Vector2.zero, 0f);
         }
     }
 }
