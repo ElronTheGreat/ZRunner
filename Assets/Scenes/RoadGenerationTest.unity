@@ -130,17 +130,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eccf93abef9e8de4f9eb0eed03ffb17b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZombieManager
---- !u!114 &493342346 stripped
+--- !u!114 &337846683 stripped
 MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 3926332613802563265, guid: dcf567a9c26561e48ab9bea5d17c22da, type: 3}
+  m_CorrespondingSourceObject: {fileID: 4162062000980891202, guid: dcf567a9c26561e48ab9bea5d17c22da, type: 3}
   m_PrefabInstance: {fileID: 84649811537452817}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f1e0c1bbd7ed0f04385fc3af715ca3d4, type: 3}
+  m_Script: {fileID: 11500000, guid: 98e62c9ced1d5a141abe9ec3403cf2bc, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MoveInput
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponUI
 --- !u!1 &501654183
 GameObject:
   m_ObjectHideFlags: 0
@@ -372,6 +372,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CameraConstantWidth
   DefaultResolution: {x: 1080, y: 1920}
   WidthOrHeight: 0
+--- !u!114 &904422625 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4216488290512644453, guid: dcf567a9c26561e48ab9bea5d17c22da, type: 3}
+  m_PrefabInstance: {fileID: 84649811537452817}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2600cb56b6b1c44d8fd66dfbc7deb03, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameInputLayer
 --- !u!114 &1068295078 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 3859880146236510165, guid: dcf567a9c26561e48ab9bea5d17c22da, type: 3}
@@ -625,6 +636,74 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: dcf567a9c26561e48ab9bea5d17c22da, type: 3}
+--- !u!1001 &827995346584200493
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 5727405760453979006, guid: 778ac0a31fcaeb9429afcfa6919e3dee, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5727405760453979006, guid: 778ac0a31fcaeb9429afcfa6919e3dee, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5727405760453979006, guid: 778ac0a31fcaeb9429afcfa6919e3dee, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5727405760453979006, guid: 778ac0a31fcaeb9429afcfa6919e3dee, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5727405760453979006, guid: 778ac0a31fcaeb9429afcfa6919e3dee, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5727405760453979006, guid: 778ac0a31fcaeb9429afcfa6919e3dee, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5727405760453979006, guid: 778ac0a31fcaeb9429afcfa6919e3dee, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5727405760453979006, guid: 778ac0a31fcaeb9429afcfa6919e3dee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5727405760453979006, guid: 778ac0a31fcaeb9429afcfa6919e3dee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5727405760453979006, guid: 778ac0a31fcaeb9429afcfa6919e3dee, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7419315628100227028, guid: 778ac0a31fcaeb9429afcfa6919e3dee, type: 3}
+      propertyPath: m_Name
+      value: PickupManager
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 778ac0a31fcaeb9429afcfa6919e3dee, type: 3}
+--- !u!114 &3501917554492901878 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 9215866835151479688, guid: 778ac0a31fcaeb9429afcfa6919e3dee, type: 3}
+  m_PrefabInstance: {fileID: 827995346584200493}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 925be61494eace94c976a4019893d8d6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PickupManager
 --- !u!1001 &3831993436863987766
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -634,13 +713,17 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 1538898742213717112, guid: c3ea90e54411a5e4684264f867d62d59, type: 3}
-      propertyPath: moveInput
+      propertyPath: gameInput
       value: 
-      objectReference: {fileID: 493342346}
+      objectReference: {fileID: 904422625}
     - target: {fileID: 1806321213509471594, guid: c3ea90e54411a5e4684264f867d62d59, type: 3}
       propertyPath: healthUI
       value: 
       objectReference: {fileID: 1068295078}
+    - target: {fileID: 1806321213509471594, guid: c3ea90e54411a5e4684264f867d62d59, type: 3}
+      propertyPath: weaponUI
+      value: 
+      objectReference: {fileID: 337846683}
     - target: {fileID: 2453903791278003262, guid: c3ea90e54411a5e4684264f867d62d59, type: 3}
       propertyPath: m_Name
       value: Player
@@ -782,6 +865,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 3831993436863987767}
     - target: {fileID: 5961467868115007918, guid: ee5404e1101ac24478985d0a2e1585e5, type: 3}
+      propertyPath: pickupManager
+      value: 
+      objectReference: {fileID: 3501917554492901878}
+    - target: {fileID: 5961467868115007918, guid: ee5404e1101ac24478985d0a2e1585e5, type: 3}
       propertyPath: zombieManager
       value: 
       objectReference: {fileID: 298760062}
@@ -908,3 +995,4 @@ SceneRoots:
   - {fileID: 1581770652}
   - {fileID: 5880489995228405492}
   - {fileID: 8240186488485289467}
+  - {fileID: 827995346584200493}

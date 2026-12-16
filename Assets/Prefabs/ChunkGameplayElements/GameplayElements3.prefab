@@ -35,6 +35,7 @@ Transform:
   - {fileID: 8949974372676134491}
   - {fileID: 6192781890442833837}
   - {fileID: 3438373622678591640}
+  - {fileID: 3526383985724747272}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &963803284445859527
@@ -51,6 +52,68 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ChunkGameplayElements
   size: {x: 7, y: 7}
   color: {r: 1, g: 0, b: 0, a: 0.25}
+--- !u!1001 &1386864566378134450
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 4634504938265075104}
+    m_Modifications:
+    - target: {fileID: 2580310199377368506, guid: a1ca955d4289f4540a402c1937d96133, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 2.74
+      objectReference: {fileID: 0}
+    - target: {fileID: 2580310199377368506, guid: a1ca955d4289f4540a402c1937d96133, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 2.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 2580310199377368506, guid: a1ca955d4289f4540a402c1937d96133, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2580310199377368506, guid: a1ca955d4289f4540a402c1937d96133, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2580310199377368506, guid: a1ca955d4289f4540a402c1937d96133, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2580310199377368506, guid: a1ca955d4289f4540a402c1937d96133, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2580310199377368506, guid: a1ca955d4289f4540a402c1937d96133, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2580310199377368506, guid: a1ca955d4289f4540a402c1937d96133, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2580310199377368506, guid: a1ca955d4289f4540a402c1937d96133, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2580310199377368506, guid: a1ca955d4289f4540a402c1937d96133, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7650521584344514014, guid: a1ca955d4289f4540a402c1937d96133, type: 3}
+      propertyPath: m_Name
+      value: PickupSpawnPoint
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: a1ca955d4289f4540a402c1937d96133, type: 3}
+--- !u!4 &3526383985724747272 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 2580310199377368506, guid: a1ca955d4289f4540a402c1937d96133, type: 3}
+  m_PrefabInstance: {fileID: 1386864566378134450}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &2621424473923205725
 PrefabInstance:
   m_ObjectHideFlags: 0

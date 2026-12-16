@@ -8,12 +8,14 @@ public class Player : MonoBehaviour
     [SerializeField] private float initialInvisibilityGraceTime;
 
     [Header("Player Systems")]
-    [SerializeField] private PlayerHealth health;
+    public PlayerHealth health;
     [SerializeField] private PlayerInput input;
     [SerializeField] private PlayerMovement movement;
     [SerializeField] private PlayerAnimator animator;
-    [SerializeField] private WeaponHandler weaponHandler;
+    public WeaponHandler weaponHandler;
+    [SerializeField] private PlayerPickupCollector collector;
     [SerializeField] private HealthUI healthUI;
+    [SerializeField] private WeaponUI weaponUI;
 
     private PlayerState state;
     private PlayerEvents events;
@@ -23,6 +25,7 @@ public class Player : MonoBehaviour
         state = new PlayerState
         {
             health = initialHealth,
+            maxHealth = initialHealth,
             movementSpeed = initialMovementSpeed,
             isDead = false,
             invulnerabilityGraceTime = initialInvisibilityGraceTime
@@ -32,11 +35,14 @@ public class Player : MonoBehaviour
 
         //Player Systems
         movement.Initialize(input, state);
+        weaponHandler.Initialize(input, state, events);
         health.Initialize(state, events);
         animator.Initialize(state, events);
+        collector.Initialize(this);
 
         //UI
         healthUI.Initialize(events, state.health);
+        weaponUI.Initialize(events);
 
         events.OnDied += HandleDeath;
     }

@@ -32,7 +32,15 @@ public class PlayerHealth : MonoBehaviour
         events.RaiseOnDied();
     }
 
-    public void GrantInvulnerabilityGrace(float duration)
+    public void Heal()
+    {
+        if(state.health < state.maxHealth)
+            state.health++;
+
+        events.RaiseOnLivesChanged(state.health);
+    }
+
+    private void GrantInvulnerabilityGrace(float duration)
     {
         state.invulnerabilitySources++;
         events.RaiseOnInvulnerabilityGraceChange();
