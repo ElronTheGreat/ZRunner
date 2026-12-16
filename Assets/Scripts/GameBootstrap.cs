@@ -1,4 +1,3 @@
-using System.Collections.Generic;
 using UnityEngine;
 
 public class GameBootstrap : MonoBehaviour
@@ -7,6 +6,7 @@ public class GameBootstrap : MonoBehaviour
     [SerializeField] private Player player;
     [SerializeField] private LevelGeneration levelGeneration;
     [SerializeField] private ZombieManager zombieManager;
+    [SerializeField] private PickupManager pickupManager;
 
     private LevelContext ctx;
 
@@ -18,12 +18,14 @@ public class GameBootstrap : MonoBehaviour
         {
             player = player,
             levelGeneration = levelGeneration,
-            zombieManager = zombieManager
+            zombieManager = zombieManager,
+            pickupManager = pickupManager
             //...
         };
 
         LevelServices.Initialize(ctx);
         zombieManager.Initialize(ctx);
+        pickupManager.Initialize(ctx);
 
         //perk manager initailization...
         //...

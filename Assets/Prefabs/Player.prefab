@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 1106391635414872279}
   - component: {fileID: 2903200247044844125}
   - component: {fileID: 5149753249027707739}
+  - component: {fileID: 882355434945739}
   - component: {fileID: 9218118654693376075}
   - component: {fileID: 6710618588698396665}
   - component: {fileID: 5136599966252169742}
@@ -61,7 +62,9 @@ MonoBehaviour:
   movement: {fileID: 4165780671499968125}
   animator: {fileID: 5149753249027707739}
   weaponHandler: {fileID: 2903200247044844125}
+  collector: {fileID: 882355434945739}
   healthUI: {fileID: 0}
+  weaponUI: {fileID: 0}
 --- !u!114 &1538898742213717112
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -74,7 +77,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d9e0d139f894a1544a5baaaf80ec590f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerInput
-  moveInput: {fileID: 0}
+  gameInput: {fileID: 0}
 --- !u!114 &4165780671499968125
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -112,6 +115,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b0c86362c32b0cd4bb77aa894e4481e2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WeaponHandler
+  zombieHitTargetLayer:
+    serializedVersion: 2
+    m_Bits: 256
+  shotLineVisual: {fileID: 3479777156634092772, guid: f9ff7f62d6060ea4e873a268442fc1da, type: 3}
 --- !u!114 &5149753249027707739
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -125,6 +132,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerAnimator
   anim: {fileID: 9218118654693376075}
+--- !u!114 &882355434945739
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2453903791278003262}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c399b1b2b83e06a499aae3b07bb37320, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerPickupCollector
 --- !u!95 &9218118654693376075
 Animator:
   serializedVersion: 7
@@ -267,7 +286,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: 376869360, guid: afe4ffef51574254c9d69d4cffb5adcc, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}

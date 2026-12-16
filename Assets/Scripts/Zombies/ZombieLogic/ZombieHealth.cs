@@ -31,4 +31,6 @@ public class ZombieHealth : MonoBehaviour
         state.isDead = true;
         events.RaiseOnDied();
     }
+
+    public bool IsDead() => state.isDead;
 }

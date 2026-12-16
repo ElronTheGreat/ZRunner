@@ -6,24 +6,24 @@ public class HealthUI : MonoBehaviour
     [SerializeField] private TMP_Text healthText;
     [SerializeField] private TMP_Text deathText;
 
-    private PlayerEvents _events;
-    private int _maxLives;
+    private PlayerEvents events;
+    private int maxLives;
 
     public void Initialize(PlayerEvents events, int maxLives)
     {
-        _events = events;
-        _maxLives = maxLives;
-        _events.OnLivesChanged += OnLivesChanged;
-        _events.OnDied += OnDied;
+        this.events = events;
+        this.maxLives = maxLives;
+        this.events.OnLivesChanged += OnLivesChanged;
+        this.events.OnDied += OnDied;
 
-        healthText.text = _maxLives.ToString();
+        healthText.text = this.maxLives.ToString();
     }
 
     void OnDestroy()
     {
-        if (_events == null) return;
-        _events.OnLivesChanged -= OnLivesChanged;
-        _events.OnDied -= OnDied;
+        if (events == null) return;
+        events.OnLivesChanged -= OnLivesChanged;
+        events.OnDied -= OnDied;
     }
 
     void OnLivesChanged(int lives)

@@ -22,7 +22,7 @@ public class ZombieSpawnPoint : MonoBehaviour
     //Zombie Spawn Point
     private void OnDrawGizmos()
     {
-        Gizmos.color = Color.green;
+        Gizmos.color = Color.red;
         Gizmos.DrawWireCube(transform.position, new Vector2(1f, 1f));
     }
 }
