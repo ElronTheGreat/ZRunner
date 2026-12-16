@@ -25,3 +25,8 @@ Controls
 
 Installation & Launch
 
+Technologies Used
+
+Project Structure
+
+Team Members
