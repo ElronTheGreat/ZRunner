@@ -44,5 +44,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 925be61494eace94c976a4019893d8d6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PickupManager
-  testWeaponPickup: {fileID: 3324916189687655641, guid: 5725452cf202b0840972a4a2eb84feaf, type: 3}
+  testWeaponPickups:
+  - {fileID: 3324916189687655641, guid: 5725452cf202b0840972a4a2eb84feaf, type: 3}
+  - {fileID: 3324916189687655641, guid: 8af626aa4c3469a4799aaef6b15d1fd6, type: 3}
   testHealthPickup: {fileID: 8305309516402938691, guid: 46625790f049cc041aab62535f82301a, type: 3}

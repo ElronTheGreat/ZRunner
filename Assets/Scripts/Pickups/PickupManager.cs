@@ -4,7 +4,7 @@ public class PickupManager : MonoBehaviour
 {
     private LevelContext levelContext;
 
-    [SerializeField] private GameObject testWeaponPickup; // -> list of available weapon configs
+    [SerializeField] private GameObject[] testWeaponPickups; // -> list of available weapon configs
     [SerializeField] private GameObject testHealthPickup;
 
     public void Initialize(LevelContext ctx) => levelContext = ctx;
@@ -16,7 +16,7 @@ public class PickupManager : MonoBehaviour
         if (Random.Range(0, 2) == 1) //TEST
             return null;
 
-        var pickupToSpawn = Random.Range(0, 2) == 1 ? testWeaponPickup : testHealthPickup; //TEST
+        var pickupToSpawn = Random.Range(0, 2) == 1 ? testWeaponPickups[Random.Range(0, testWeaponPickups.Length)] : testHealthPickup; //TEST
         return SpawnPickup(pickupToSpawn, sender);
     }
 

@@ -3,7 +3,8 @@ using UnityEngine;
 
 public class HealthUI : MonoBehaviour
 {
-    [SerializeField] private TMP_Text healthText;
+    [SerializeField] private GameObject heartsParent;
+    [SerializeField] private GameObject heartPrefab;
     [SerializeField] private TMP_Text deathText;
 
     private PlayerEvents events;
@@ -16,7 +17,7 @@ public class HealthUI : MonoBehaviour
         this.events.OnLivesChanged += OnLivesChanged;
         this.events.OnDied += OnDied;
 
-        healthText.text = this.maxLives.ToString();
+        RenderHearts(this.maxLives);
     }
 
     void OnDestroy()
@@ -31,11 +32,20 @@ public class HealthUI : MonoBehaviour
         if(lives < 0)
             lives = 0;
 
-        healthText.text = lives.ToString();
+        RenderHearts(lives);
     }
 
     void OnDied()
     {
         deathText.gameObject.SetActive(true);
+    }
+
+    private void RenderHearts(int count)
+    {
+        for (int i = heartsParent.transform.childCount - 1; i >= 0; i--)
+            Object.Destroy(heartsParent.transform.GetChild(i).gameObject);
+
+        for (int i = 0; i < count; i++)
+            Instantiate(heartPrefab, heartsParent.transform);
     }
 }
