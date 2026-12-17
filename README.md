@@ -9,7 +9,7 @@
 
 ## 2. Демонстрація ігрового процесу
 
- ! [Демка ігри](README_IMG/ZRunerGamePlayGIF.gif.mp4)
+ ! [Демка ігри](README_IMG/game.gif)
 
 ## 3. Реалізований функціонал
 
